@@ -15,6 +15,6 @@ This application is a responsive website created using Twitter Bootstrap. This a
 * Alert
 * Modal window
 
-Refer [http://modernpathshala.com/Learn/Bootstrap/video](http://modernpathshala.com/Learn/Bootstrap/video) for video tutorials of Creating responsive website using bootstrap.
+Refer [http://modernpathshala.com/Learn/Bootstrap/Video](http://modernpathshala.com/Learn/Bootstrap/Video) for video tutorials of Creating responsive website using bootstrap.
 
 
